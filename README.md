@@ -31,8 +31,20 @@ I design and engineer fast, clinical-grade web applications, bespoke healthcare 
 
 | System | Role &amp; Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| <img src="assets/neurocardio-mark.svg" alt="NeuroCardio mark" width="16" height="16" /> **[NeuroCardio](https://neurocardio.app)** | Founder &amp; Architect · React 19, Vite, Tailwind CSS, GSAP, Framer Motion | Digital healthcare &amp; AI systems studio — **99/100 Mobile &amp; 100/100 Desktop Lighthouse**, jitter-free scroll-morph navigation, deferred GSAP choreography, and linked Entity SEO/GEO graph | [Live Site](https://neurocardio.app) · [Genesis R&amp;D](https://neurocardio.app/genesis) |
-| **[Veridian Dental &amp; Implant Studio](https://veridian-dental.vercel.app)** | Architect · Next.js 15 App Router, TypeScript, Tailwind CSS v4, Framer Motion | Bespoke editorial luxury dental showcase — 60fps `clip-path` Before/After curtain slider, real-time USD treatment fee estimator with `localStorage` persistence, and WCAG AA light/dark craft | [Live Demo](https://veridian-dental.vercel.app) · [Repository](https://github.com/m-yousuf-aamir/veridian-dental) |
+| <img src="assets/neurocardio-mark.svg" alt="NeuroCardio mark" width="18" height="18" /> **[NeuroCardio](https://neurocardio.app)** | Founder &amp; Architect · React 19, Vite, Tailwind CSS, GSAP, Framer Motion | Digital healthcare &amp; AI systems studio — **100/100 Mobile &amp; Desktop PageSpeed · 4/4 Agentic Browsing**, `0 ms` TBT, `0` CLS, jitter-free scroll-morph navigation, deferred GSAP choreography &amp; linked Entity SEO/GEO graph | [Live Site](https://neurocardio.app) · [Genesis R&amp;D](https://neurocardio.app/genesis) |
+| <img src="assets/veridian-mark.svg" alt="Veridian Dental &amp; Implant Studio mark" width="18" height="18" /> **[Veridian Dental &amp; Implant Studio](https://veridian-dental.vercel.app)** | Architect · Next.js 15 App Router, TypeScript, Tailwind CSS v4, Framer Motion | Bespoke editorial luxury dental showcase — 60fps `clip-path` Before/After curtain slider, real-time USD treatment fee estimator with `localStorage` persistence &amp; WCAG AA light/dark craft | [Live Demo](https://veridian-dental.vercel.app) · [Repository](https://github.com/m-yousuf-aamir/veridian-dental) |
+
+---
+
+### Verified Production Benchmarks
+
+<details open>
+  <summary><strong>neurocardio.app — Live PageSpeed Insights (100/100 Mobile &amp; Desktop · 4/4 Agentic Browsing)</strong></summary>
+  <br/>
+  <a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fneurocardio.app%2F">
+    <img src="./assets/neurocardio-pagespeed-proof.png" alt="NeuroCardio live Mobile and Desktop PageSpeed Insights 100/100 verification" width="100%" />
+  </a>
+</details>
 
 ---
 
@@ -40,7 +52,7 @@ I design and engineer fast, clinical-grade web applications, bespoke healthcare 
 
 - **Frontend &amp; Motion Architecture:** Next.js 15 (App Router / SSG), React 19, TypeScript, Tailwind CSS, GSAP `ScrollTrigger`, Framer Motion, Remotion programmatic product demos
 - **Backend &amp; AI Systems:** Node.js, Python, Flask, PostgreSQL, Supabase, Prisma, Redis, typed APIs, speed-to-lead clinical intake &amp; WhatsApp automation
-- **Performance &amp; Discoverability:** Core Web Vitals engineering (`95–100` Mobile &amp; Desktop), zero-CLS font metric matching, JSON-LD Knowledge Graphs, Google Image Sitemaps, and GEO/AEO optimization
+- **Performance &amp; Discoverability:** Core Web Vitals engineering (`100/100` Mobile &amp; Desktop), zero-CLS font metric matching, JSON-LD Knowledge Graphs, Google Image Sitemaps &amp; GEO/AEO optimization
 
 ---
 
